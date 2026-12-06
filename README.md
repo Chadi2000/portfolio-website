@@ -17,6 +17,6 @@ Keep using the existing Netlify project. A new project, domain, or hosting servi
 
 ## Updating content
 
-Edit `index.html` for profile, employment, projects, education, skills, and contact details. Replace `assets/Chadi Monla CV.docx` when updating the downloadable CV.
+Edit `index.html` for profile, employment, projects, education, skills, and contact details. Replace `assets/Chadi Monla CV.pdf` when updating the downloadable CV.
 
 `style.css` defines the layout, colors, and animations; `mediaqueries.css` handles responsive and reduced-motion styles. Theme choice is saved locally in the visitor's browser, with dark mode as the initial theme. The site works without JavaScript; the navigation stays visible and the content remains readable.
